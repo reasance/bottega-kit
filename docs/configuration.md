@@ -218,6 +218,34 @@ models` lists them); `effort` is passed as `--effort` too. No dispatch
 stays in your `agy` history. See
 [compatibility.md](compatibility.md#agy).
 
+## Optional GLM-5.4 implementation profile
+
+Z.ai documents GLM-5.4 through Claude Code on the GLM Coding Plan. Add
+this entry to your own `profiles` object and bind a role to `glm54-builder`
+when you want to use it. Store `ZAI_API_KEY` in your private environment or
+`secrets.env`.
+
+```json
+{
+  "glm54-builder": {
+    "harness": "claude",
+    "model": "glm-5.4",
+    "effort": "max",
+    "env": {
+      "ANTHROPIC_BASE_URL": "https://api.z.ai/api/anthropic",
+      "ANTHROPIC_AUTH_TOKEN": "${ZAI_API_KEY}",
+      "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-5.4",
+      "ANTHROPIC_DEFAULT_SONNET_MODEL": "glm-5.4",
+      "ANTHROPIC_DEFAULT_HAIKU_MODEL": "glm-5.4"
+    }
+  }
+}
+```
+
+This example follows the provider's [Claude Code guide](https://docs.z.ai/devpack/tool/claude).
+See [model benchmarks](model-benchmarks.md) for GLM-5.4, MiniMax-M4 and Qwen4
+35B A3B. The latter two entries document benchmarks and API availability.
+
 ## The key file
 
 `${XDG_CONFIG_HOME:-~/.config}/bottega-kit/secrets.env`, beside `config.json`,

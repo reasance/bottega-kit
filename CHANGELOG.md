@@ -4,6 +4,8 @@ All notable changes to bottega-kit. Dates are when the version was cut.
 
 ## [Unreleased]
 
+- Document an optional GLM-5.4 Claude Code profile and add the three December model benchmarks.
+
 ## [0.6.0] — 2026-11-25
 
 ### Added

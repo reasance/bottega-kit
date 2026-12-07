@@ -10,6 +10,34 @@ before tagging. Numbers are never carried forward from an earlier release.
 
 ## Verified snapshot
 
+**0.6.0 release candidate, verified on 2026-12-07** on macOS 26.5.1
+(arm64), with Claude Code `2.1.337`, Python `3.15.2`, Git `2.50.1`
+and gh `2.106.1`. The source candidate was `130d050`.
+
+The complete `new`, `plan`, `approve`, `run`, `pr` flow ran on a
+private disposable greeter repository with isolated Bottega configuration,
+data, state and cache. The owner selected one explicit `release-opus`
+profile at `high` for the planner, implementer and reviewer. All three
+receipts record provider-reported `claude-opus-5-5`.
+
+| Role | Duration | CLI-reported USD | Result |
+|---|---:|---:|---|
+| planner | 46.096 s | 0.1821164 | planned |
+| implementer | 36.463 s | 0.2548356 | done |
+| reviewer | 27.555 s | 0.2584908 | ready |
+
+The reviewer returned `ready` in round 1 of 1. Independent verification
+passed all nine unit tests and eight direct CLI cases for default and named
+greetings, repetition and invalid counts. The private pull request targeted
+`main` and contained exactly `greet.py`, `test_greet.py` and `README.md`.
+The receipt count was three after the PR opened. Costs are Claude Code's
+estimates.
+
+The offline gate passed all 13 suites, seven npm installer tests, version
+consistency, Ruff `0.13.0` and ShellCheck `0.11.0`.
+
+### Previous snapshot — 0.5.1
+
 **0.5.1, verified on 2026-11-16** on macOS with Claude Code `2.1.325`,
 Codex CLI `0.169.0`, Qwen Code `0.27.1`, agy `1.5.9`, Python `3.15.2`
 and gh `2.104.0`. The functional workflow ran immediately before the

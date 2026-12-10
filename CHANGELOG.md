@@ -4,6 +4,19 @@ All notable changes to bottega-kit. Dates are when the version was cut.
 
 ## [Unreleased]
 
+## [0.6.0] — 2026-12-10
+
+### Added
+
+- Add `neon-builder` at high and `neon-planner` and `neon-judge` at xhigh for Antigravity.
+- Document an optional GLM-5.4 Claude Code profile.
+
+### Changed
+
+- Check the exact account-enabled Neon effort ID before launching the CLI.
+- Refresh the model reference to Artificial Analysis Intelligence Index v5.0.2.
+- Add the December benchmarks for GLM-5.4, MiniMax-M4 and Qwen4 35B A3B.
+
 ## [0.5.1] — 2026-11-16
 
 ### Changed

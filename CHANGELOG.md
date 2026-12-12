@@ -4,6 +4,11 @@ All notable changes to bottega-kit. Dates are when the version was cut.
 
 ## [Unreleased]
 
+## [0.7.0] — 2026-12-12
+
+- Use GPT-6.3 Astra at high effort for the starter Codex reviewer.
+- Add GPT-6.3 Astra's fixed-effort scores and task costs to the model reference.
+
 ## [0.6.0] — 2026-12-10
 
 ### Added

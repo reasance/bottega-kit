@@ -33,11 +33,10 @@ harness, which is the CLI that runs the role (`claude`, `codex`, `kimi`,
 `grok`, `muse` or `agy`), a model and an effort. One profile may serve
 several roles.
 
-## Current release: 0.6.0
+## Current release: 0.7.0
 
-Gemini 4 Neon adds optional Antigravity profiles for implementation, planning
-and judgment. Bottega checks the exact account-enabled model ID before launch.
-The benchmark reference uses Artificial Analysis v5.0.2.
+The starter Codex reviewer uses GPT-6.3 Astra at high effort. The model
+reference includes its fixed-effort measurements on Artificial Analysis v5.0.2.
 
 See [the changelog](CHANGELOG.md) and [compatibility checks](docs/compatibility.md).
 

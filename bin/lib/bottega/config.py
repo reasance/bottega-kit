@@ -343,7 +343,7 @@ CLAUDE_ROLES = {
 # BEGIN controller-models: codex-profiles
 CODEX_PROFILES = {
     "sol-builder": {"harness": "codex", "model": "gpt-6.1-sol", "effort": "high"},
-    "astra-reviewer": {"harness": "codex", "model": "gpt-6-astra", "effort": "high"},
+    "astra-reviewer": {"harness": "codex", "model": "gpt-6.3-astra", "effort": "high"},
     "terra-builder": {"harness": "codex", "model": "gpt-6.1-terra", "effort": "high"},
 }
 # END controller-models: codex-profiles

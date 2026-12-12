@@ -10,6 +10,27 @@ before tagging. Numbers are never carried forward from an earlier release.
 
 ## Verified snapshot
 
+**0.7.0 release candidate, verified on 2026-12-12** on macOS with
+Codex CLI `0.177.3`, using a private disposable greeter repository.
+The complete `new`, `plan`, `approve`, `run`, `pr` flow requested
+`gpt-6.3-astra` at high for all three roles.
+
+| Role | Duration | Result |
+|---|---:|---|
+| planner | 54.125 s | planned |
+| implementer | 81.701 s | done |
+| reviewer | 60.036 s | ready |
+
+The reviewer returned `ready` in round 1 of 1. Independent checks passed
+all four unit tests and eight direct CLI cases. The private pull request
+contained exactly the three expected files and the receipt count stayed
+at three. The Codex receipts record requested-only model identity.
+
+The offline gate passed all 13 suites, seven npm installer tests, version
+consistency and Ruff `0.13.0`.
+
+### Previous snapshot — 0.6.0
+
 **0.6.0 release candidate, verified on 2026-12-07** on macOS 26.5.1
 (arm64), with Claude Code `2.1.337`, Python `3.15.2`, Git `2.50.1`
 and gh `2.106.1`. The source candidate was `130d050`.
